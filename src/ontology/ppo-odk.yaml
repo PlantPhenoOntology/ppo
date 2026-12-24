@@ -40,7 +40,6 @@ export_formats:
   - obo
 import_group:
   use_base_merging: TRUE
-  mirror_max_time_download: 500
   annotation_properties:
     - rdfs:label
     - IAO:0000115                   # definition

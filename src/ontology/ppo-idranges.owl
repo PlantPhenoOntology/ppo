@@ -91,9 +91,9 @@ Datatype: idrange:8
 
     Annotations: 
         allocatedto: "PPO_linker_classes-stages"
-    
-    EquivalentTo: 
-        xsd:integer[>= 0005000 , <= 0005199]
+
+    EquivalentTo:
+        xsd:integer[>= 0005400 , <= 0005599]
 
 Datatype: idrange:9
 
